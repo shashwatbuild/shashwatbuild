@@ -19,17 +19,6 @@
 
 ---
 
-## ⭐ Featured: Buddy
-
-<div align="center">
-
-<a href="https://github.com/shashwatbuild/buddy-for-paytm"><img src="https://raw.githubusercontent.com/shashwatbuild/buddy-for-paytm/main/media/fake-payment.gif" width="760" alt="Buddy catches a fake payment screenshot"></a>
-
-</div>
-
-🤝 **[Buddy for Paytm](https://github.com/shashwatbuild/buddy-for-paytm)**: an AI teammate for shopkeepers that works through 26 everyday problems by voice or text.
-<sub>Hackathon prototype on sample data. Not an official Paytm product.</sub>
-
 ## 🚀 Projects
 
 | Project | What it does |
@@ -39,6 +28,7 @@
 | ⚡ [Real-time streaming pipeline](https://github.com/shashwatbuild/RealTime-Data-Streaming-End-to-End-Data-Pipeline) | Kafka, Spark, Airflow, Cassandra and Docker, end to end |
 | 💻 [DataReveal](https://github.com/shashwatbuild/DataReveal) | Ask questions of spreadsheets and documents (SQL agent + RAG) |
 | 🎯 [FocusMate](https://github.com/shashwatbuild/FocusMate-Prototype) | AI study app prototype · [Live demo](https://shashwatbuild.github.io/FocusMate-Prototype/) |
+| 🤝 [Buddy for Paytm](https://github.com/shashwatbuild/buddy-for-paytm) | AI teammate for shopkeepers; hackathon prototype, not an official Paytm product |
 
 ## 🧭 What I care about
 
