@@ -1,19 +1,19 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/top-night-ff4e4015.svg"><img src="assets/top-18e808e8.svg" width="100%" alt="Shashwat Saxena: Agentic AI Engineer and AI Solutions Engineer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/top-night-3d755909.svg"><img src="assets/top-8222999e.svg" width="100%" alt="Shashwat Saxena: Agentic AI Engineer and AI Solutions Engineer"></picture>
 
 <br><br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-night-3c25f601.svg"><img src="assets/toolkit-145187d0.svg" width="100%" alt="Toolkit: Agentic AI, A2A, LangChain, Voice AI, LLMs, OpenAI, Sarvam AI, RAG, FAISS, Python, FastAPI, React, Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-night-128573eb.svg"><img src="assets/toolkit-20c0391a.svg" width="100%" alt="Toolkit: Agentic AI, A2A, LangChain, Voice AI, LLMs, OpenAI, Sarvam AI, RAG, FAISS, Python, FastAPI, React, Docker"></picture>
 
 <br><br>
 
 ### I pick up a problem, then build the solution
 
-<a href="https://github.com/shashwatbuild/buddy-for-paytm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-buddy-night-68e3340e.svg"><img src="assets/work-buddy-74e5865d.svg" width="100%" alt="Problem: Merchants face many problems every day and lose time waiting. Built: Buddy. One AI teammate for payments, loans and shop work. Just speak to it."></picture></a>
-<a href="https://github.com/shashwatbuild/decath-clone-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-rag-night-58595be3.svg"><img src="assets/work-rag-5aa1970b.svg" width="100%" alt="Problem: Shoppers face endless choices with little honest guidance. Built: RAG Shopper. A Decathlon clone: a shopping companion that backs its suggestions with evidence."></picture></a>
-<a href="https://github.com/shashwatbuild/DataReveal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-reveal-night-fb66dfc0.svg"><img src="assets/work-reveal-afb22f25.svg" width="100%" alt="Problem: Teams have the data but still wait for someone to turn it into answers. Built: DataReveal. Ask in plain words and get answers from spreadsheets or documents."></picture></a>
-<a href="https://github.com/shashwatbuild/FocusMate-Prototype"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-focus-night-4926af1a.svg"><img src="assets/work-focus-f1c7880f.svg" width="100%" alt="Problem: Students put in the hours but cannot see what they have understood. Built: FocusMate. An AI study app with plans, quizzes and knowledge gaps."></picture></a>
+<a href="https://github.com/shashwatbuild/buddy-for-paytm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-buddy-night-ae668c99.svg"><img src="assets/work-buddy-9ccedbfa.svg" width="100%" alt="Problem: Merchants face many problems every day and lose time waiting. Built: Buddy. One AI teammate for payments, loans and shop work. Just speak to it."></picture></a>
+<a href="https://github.com/shashwatbuild/decath-clone-rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-rag-night-779ce37a.svg"><img src="assets/work-rag-50017f3d.svg" width="100%" alt="Problem: Shoppers face endless choices with little honest guidance. Built: RAG Shopper. A Decathlon clone: a shopping companion that backs its suggestions with evidence."></picture></a>
+<a href="https://github.com/shashwatbuild/DataReveal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-reveal-night-42413e57.svg"><img src="assets/work-reveal-94e4cb06.svg" width="100%" alt="Problem: Teams have the data but still wait for someone to turn it into answers. Built: DataReveal. Ask in plain words and get answers from spreadsheets or documents."></picture></a>
+<a href="https://github.com/shashwatbuild/FocusMate-Prototype"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-focus-night-97b53d96.svg"><img src="assets/work-focus-5954aaae.svg" width="100%" alt="Problem: Students put in the hours but cannot see what they have understood. Built: FocusMate. An AI study app with plans, quizzes and knowledge gaps."></picture></a>
 
 <sub>
 🤝 Buddy: <a href="https://buddy-merchant.vercel.app">live</a> · <a href="https://youtu.be/y2ASGMUo57Q">video</a> &nbsp;|&nbsp;
