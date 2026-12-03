@@ -2,7 +2,9 @@
 
 <img src="assets/top-d161e5e1.svg" width="100%" alt="Shashwat Saxena: Agentic AI Engineer and AI Solutions Engineer">
 
-<img src="assets/skills-e4448ec5.svg" width="100%" alt="Agentic AI, LLMs, RAG, A2A, Voice AI, LangChain, OpenAI, Sarvam AI, FAISS, Python, FastAPI, React">
+<br>
+
+<img src="assets/toolkit-f37c9565.svg" width="100%" alt="Toolkit. Agents: Agentic AI, A2A, LangChain, Voice AI. Models and knowledge: LLMs, OpenAI, Sarvam AI, RAG, FAISS. Build and ship: Python, FastAPI, React, Docker.">
 
 <br><br>
 
