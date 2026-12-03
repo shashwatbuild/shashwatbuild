@@ -28,7 +28,7 @@
 | ⚡ [Real-time streaming pipeline](https://github.com/shashwatbuild/RealTime-Data-Streaming-End-to-End-Data-Pipeline) | Kafka, Spark, Airflow, Cassandra and Docker, end to end |
 | 💻 [DataReveal](https://github.com/shashwatbuild/DataReveal) | Ask questions of spreadsheets and documents (SQL agent + RAG) |
 | 🎯 [FocusMate](https://github.com/shashwatbuild/FocusMate-Prototype) | AI study app prototype · [Live demo](https://shashwatbuild.github.io/FocusMate-Prototype/) |
-| 🤝 [Buddy for Paytm](https://github.com/shashwatbuild/buddy-for-paytm) | AI teammate for shopkeepers; hackathon prototype, not an official Paytm product |
+| 🤝 [Buddy for Paytm](https://github.com/shashwatbuild/buddy-for-paytm) | AI teammate for shopkeepers; hackathon prototype, not an official Paytm product · [Video](https://youtu.be/Suw6IawOaE4) |
 
 ## 🧭 What I care about
 
