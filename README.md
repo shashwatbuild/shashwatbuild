@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/top-night-4d8a1b21.svg"><img src="assets/top-465af80e.svg" width="100%" alt="Shashwat Saxena: Agentic AI Engineer and AI Solutions Engineer"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/top-night-7fdbb97d.svg"><img src="assets/top-acbcf7da.svg" width="100%" alt="Shashwat Saxena: Agentic AI Engineer and AI Solutions Engineer"></picture>
 
 <br><br>
 
