@@ -4,7 +4,7 @@
 <a href="https://github.com/shashwatbuild#gh-dark-mode-only"><picture><source media="(max-width: 767px)" srcset="assets/hero-mobile-dark.svg"><img src="assets/hero-dark.svg" width="100%" alt="Shashwat Saxena — Agentic AI Engineer &amp; AI Solutions Engineer. I turn business problems into agents that finish the work."></picture></a>
 </div>
 
-<p align="center"><a href="#selected-work"><b>Explore my work ↓</b></a> &nbsp; · &nbsp; <a href="#toolkit">My toolkit</a></p>
+<p align="center"><a href="#user-content-selected-work"><b>Explore my work ↓</b></a> &nbsp; · &nbsp; <a href="#user-content-toolkit">My toolkit</a></p>
 
 ## Selected work
 
