@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/agent-header-2bdf2566.svg" width="100%" alt="Shashwat Saxena: Agentic AI Engineer and AI Solutions Engineer">
+<img src="assets/agent-header-005ea341.svg" width="100%" alt="Shashwat Saxena: Agentic AI Engineer and AI Solutions Engineer">
 
 <img src="assets/agent-stack-b2ef164d.svg" width="100%" alt="Agentic AI, LLMs, RAG, A2A, Voice AI, LangChain, OpenAI, Ollama, Sarvam AI, FAISS, Python, FastAPI, React, Docker">
 
@@ -8,10 +8,10 @@
 
 ### I pick up a problem, then build the solution
 
-<a href="https://github.com/shashwatbuild/buddy-for-paytm"><img src="assets/build-buddy-61c2f9a6.svg" width="100%" alt="Problem: ₹1,00,000 sale, but only ₹95,840 reached the bank. Built: Buddy. A multi-agent teammate for shops that explains, alerts and speaks."></a>
-<a href="https://github.com/shashwatbuild/decath-clone-rag"><img src="assets/build-rag-ff17ee77.svg" width="100%" alt="Problem: So many products. Which one suits me? Built: RAG Shopper. A shopping companion that backs every suggestion with evidence."></a>
-<a href="https://github.com/shashwatbuild/DataReveal"><img src="assets/build-reveal-e3cb1d9e.svg" width="100%" alt="Problem: The answer is buried in sheets and documents. Built: DataReveal. Ask in plain words, get the answer from either."></a>
-<a href="https://github.com/shashwatbuild/FocusMate-Prototype"><img src="assets/build-focus-937b66d3.svg" width="100%" alt="Problem: Hours of study, and no idea what actually stuck. Built: FocusMate. AI study app with plans, quizzes and knowledge gaps."></a>
+<a href="https://github.com/shashwatbuild/buddy-for-paytm"><img src="assets/build-buddy-bbf40083.svg" width="100%" alt="Problem: ₹1,00,000 sale, but only ₹95,840 reached the bank. Built: Buddy. A multi-agent teammate for shops that explains, alerts and speaks."></a>
+<a href="https://github.com/shashwatbuild/decath-clone-rag"><img src="assets/build-rag-e367c45d.svg" width="100%" alt="Problem: So many products. Which one suits me? Built: RAG Shopper. A shopping companion that backs every suggestion with evidence."></a>
+<a href="https://github.com/shashwatbuild/DataReveal"><img src="assets/build-reveal-a4b26be1.svg" width="100%" alt="Problem: The answer is buried in sheets and documents. Built: DataReveal. Ask in plain words, get the answer from either."></a>
+<a href="https://github.com/shashwatbuild/FocusMate-Prototype"><img src="assets/build-focus-948d3073.svg" width="100%" alt="Problem: Hours of study, and no idea what actually stuck. Built: FocusMate. AI study app with plans, quizzes and knowledge gaps."></a>
 
 <sub>
 🤝 Buddy: <a href="https://buddy-merchant.vercel.app">live</a> · <a href="https://youtu.be/y2ASGMUo57Q">video</a> &nbsp;|&nbsp;
