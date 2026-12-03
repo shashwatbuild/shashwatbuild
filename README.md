@@ -23,7 +23,7 @@
 
 <div align="center">
 
-<a href="https://github.com/shashwatbuild/buddy-for-paytm"><img src="https://raw.githubusercontent.com/shashwatbuild/buddy-for-paytm/main/media/preview.gif" width="760" alt="Buddy catches a fake payment screenshot"></a>
+<a href="https://github.com/shashwatbuild/buddy-for-paytm"><img src="https://raw.githubusercontent.com/shashwatbuild/buddy-for-paytm/main/media/fake-payment.gif" width="760" alt="Buddy catches a fake payment screenshot"></a>
 
 </div>
 
