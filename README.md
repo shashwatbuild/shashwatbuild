@@ -16,7 +16,7 @@
 <a href="https://github.com/shashwatbuild/FocusMate-Prototype"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-focus-night-333e05f5.svg"><img src="assets/work-focus-2356617c.svg" width="100%" alt="Problem: Students put in the hours but cannot see what they have understood. Built: FocusMate. An AI study app with plans, quizzes and knowledge gaps."></picture></a>
 
 <sub>
-🤝 Buddy: <a href="https://buddy-merchant.vercel.app">live</a> · <a href="https://youtu.be/y2ASGMUo57Q">video</a> &nbsp;|&nbsp;
+🤝 Buddy: <a href="https://buddy-merchant.vercel.app">live</a> · <a href="https://youtu.be/GHtAJUFPMdc">video</a> &nbsp;|&nbsp;
 🛍️ RAG Shopper: <a href="https://decath-clone-rag.vercel.app">live</a> · <a href="https://youtu.be/sGDddZ8F5bQ">video</a> &nbsp;|&nbsp;
 🎯 FocusMate: <a href="https://shashwatbuild.github.io/FocusMate-Prototype/">live</a>
 </sub>
