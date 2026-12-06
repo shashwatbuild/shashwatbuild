@@ -4,7 +4,7 @@
 
 <br><br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-night-6a9b55b0.svg"><img src="assets/toolkit-49f759c3.svg" width="100%" alt="Toolkit: Agentic AI, A2A, LangChain, Voice AI, LLMs, OpenAI, Sarvam AI, RAG, FAISS, Python, FastAPI, React, Docker"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-night-6a9b55b0.svg"><img src="assets/toolkit-49f759c3.svg" width="100%" alt="Toolkit: Agentic AI, A2A, LangChain, Voice AI, LangGraph, LLMs, OpenAI, Sarvam AI, RAG, Embeddings, FAISS, Gemini, Claude, Python, FastAPI, React, Docker, TypeScript, Node"></picture>
 
 <br><br>
 
