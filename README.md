@@ -18,7 +18,7 @@
 <sub>
 🤝 Buddy: <a href="https://buddy-merchant.vercel.app">live</a> · <a href="https://youtu.be/GHtAJUFPMdc">video</a> &nbsp;|&nbsp;
 🛍️ RAG Shopper: <a href="https://decath-clone-rag.vercel.app">live</a> · <a href="https://youtu.be/sGDddZ8F5bQ">video</a> &nbsp;|&nbsp;
-🎯 FocusMate: <a href="https://github.com/shashwatbuild/FocusMate">repo</a>
+🎯 FocusMate: <a href="https://github.com/shashwatbuild/FocusMate">repo</a> · RAG · LangGraph · Gemini embeddings
 </sub>
 
 </div>
